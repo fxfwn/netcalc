@@ -1,6 +1,6 @@
 // Netcalc (c) 2025 TheSkyler-Dev Licensed under GNU GPL-v3.0
 //#include <iostream>
-//#include <print>
+//#incl
 #include <iostream>
 #include <cstdint>  // For uint32_t
 #include <string>
@@ -11,12 +11,9 @@
 
 // ANSI escape codes for formatting
 const std::string RESET      = "\033[0m";
-// const std::string FG_BLACK   = "\033[30m";
 const std::string FG_RED     = "\033[31m";
 const std::string FG_GREEN   = "\033[32m";
-// const std::string FG_YELLOW  = "\033[33m";
 const std::string FG_BLUE    = "\033[34m";
-// const std::string FG_MAGENTA = "\033[35m";
 const std::string FG_CYAN    = "\033[36m";
 const std::string FG_WHITE   = "\033[37m";
 const std::string BOLD       = "\033[1m";
